@@ -1,3 +1,75 @@
-*/.venv
-*/*.pyc
-*/.env
+# ---------- OS / 编辑器 ----------
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.orig
+*.log
+
+# VSCode / JetBrains
+.vscode/
+.idea/
+
+# 根级 .env（如 docker-compose 用）
+.env
+.env.*
+
+# ---------- Python / FastAPI（backend/） ----------
+backend/__pycache__/
+backend/**/*.py[cod]
+backend/.venv/
+backend/venv/
+backend/env/
+backend/.mypy_cache/
+backend/.pytest_cache/
+backend/.ruff_cache/
+backend/.cache/
+backend/.coverage
+backend/coverage.xml
+backend/htmlcov/
+backend/.tox/
+backend/build/
+backend/dist/
+backend/*.egg-info/
+backend/.ipynb_checkpoints/
+backend/.python-version
+
+# 运行时/上传目录（如果你有）
+backend/media/
+backend/uploads/
+
+# 环境变量文件
+backend/.env
+backend/.env.*
+
+# 注意：如果你用 Alembic，迁移脚本通常要纳入版本控制
+# backend/alembic/versions/   <- 这个目录一般不要忽略
+
+# ---------- Vue / Vite（frontend/） ----------
+frontend/node_modules/
+frontend/dist/
+# Vite 缓存（不同版本可能在这里或 node_modules/.vite）
+frontend/.vite/
+frontend/node_modules/.vite/
+
+# 环境变量文件
+frontend/.env
+frontend/.env.*
+
+# 各包管理器日志
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/pnpm-debug.log*
+
+# 可选：构建产物/临时目录（按需保留）
+frontend/.cache/
+frontend/.output/
+
+# ---------- 其它（按需） ----------
+# 本地数据库/临时文件
+*.sqlite
+*.sqlite3
+*.db
+*.pid
+*.env
